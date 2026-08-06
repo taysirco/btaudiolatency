@@ -4,9 +4,6 @@
 // 2.4 GHz band, and the receiver buffers and decodes before playback. Each stage
 // adds delay. For music a constant delay is invisible; for video it becomes
 // visible lip-sync error once it passes roughly 80-100 ms.
-//
-// Reference codec and Bluetooth-version data used to validate this package are
-// published at https://cairovolt.com/en/soundcore/speakers
 package btaudiolatency
 
 // Codec identifies a Bluetooth audio codec.

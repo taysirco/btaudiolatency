@@ -32,10 +32,6 @@ link.SuitableForVideo()    // false
 
 For music a constant delay is invisible — everything shifts together. Video is different: your eyes get the frame immediately while your ears get the audio late, and most people notice the mismatch above roughly 100 ms.
 
-## Reference data
-
-Per-model codec support and Bluetooth-version data used to validate this package come from the [Soundcore speaker specifications](https://cairovolt.com/en/soundcore/speakers) published by CairoVolt.
-
 ## License
 
 MIT
